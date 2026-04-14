@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "farm-field",
+      "description": "A lush green farm field under a clear blue sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1696441567908-6a04d49e1350?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYXJtJTIwZmllbGR8ZW58MHx8fHwxNzU5MDQ3MzA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farm field"
+    },
+    {
+      "id": "symptom-leaf",
+      "description": "A close-up of a leaf showing disease symptoms.",
+      "imageUrl": "https://images.unsplash.com/photo-1603316781051-d0d4bc0c7145?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkaXNlYXNlZCUyMGxlYWZ8ZW58MHx8fHwxNzU5MTAzOTg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diseased leaf"
+    }
+  ]
+}

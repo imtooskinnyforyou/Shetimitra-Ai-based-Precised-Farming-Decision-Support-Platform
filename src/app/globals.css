@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 90 50% 98%;
+    --foreground: 130 20% 18%;
+
+    --card: 95 50% 98%;
+    --card-foreground: 142 22% 14%;
+
+    --popover: 95 50% 98%;
+    --popover-foreground: 142 22% 14%;
+
+    --primary: 95 77% 33%;
+    --primary-foreground: 95 100% 98%;
+
+    --secondary: 46 100% 74%;
+    --secondary-foreground: 40 10% 15%;
+
+    --muted: 46 100% 90%;
+    --muted-foreground: 40 10% 18%;
+
+    --accent: 42 100% 50%;
+    --accent-foreground: 42 100% 12%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 95 25% 85%;
+    --input: 95 30% 96%;
+    --ring: 42 100% 50%;
+
+    --radius: 0.5rem;
+
+    --chart-1: 95 77% 33%;
+    --chart-2: 42 100% 50%;
+    --chart-3: 46 100% 74%;
+    --chart-4: 143 23% 42%;
+    --chart-5: 48 100% 55%;
+
+    --sidebar-background: 92 40% 95%;
+    --sidebar-foreground: 142 22% 14%;
+    --sidebar-primary: 95 77% 33%;
+    --sidebar-primary-foreground: 95 100% 98%;
+    --sidebar-accent: 42 100% 50%;
+    --sidebar-accent-foreground: 42 100% 12%;
+    --sidebar-border: 95 30% 88%;
+    --sidebar-ring: 42 100% 50%;
+  }
+
+  .dark {
+    --background: 90 50% 12%;
+    --foreground: 142 22% 94%;
+
+    --card: 147 24% 12%;
+    --card-foreground: 95 100% 98%;
+
+    --popover: 147 24% 12%;
+    --popover-foreground: 95 100% 98%;
+
+    --primary: 95 77% 33%;
+    --primary-foreground: 95 100% 98%;
+
+    --secondary: 46 100% 74%;
+    --secondary-foreground: 40 10% 95%;
+
+    --muted: 50 100% 14%;
+    --muted-foreground: 42 100% 98%;
+
+    --accent: 42 100% 50%;
+    --accent-foreground: 42 100% 12%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 95 25% 18%;
+    --input: 147 24% 16%;
+    --ring: 42 100% 50%;
+    
+    --chart-1: 95 77% 33%;
+    --chart-2: 42 100% 50%;
+    --chart-3: 46 100% 74%;
+    --chart-4: 143 23% 42%;
+    --chart-5: 48 100% 55%;
+
+    --sidebar-background: 147 24% 12%;
+    --sidebar-foreground: 95 100% 98%;
+    --sidebar-primary: 95 77% 33%;
+    --sidebar-primary-foreground: 95 100% 98%;
+    --sidebar-accent: 42 100% 50%;
+    --sidebar-accent-foreground: 42 100% 12%;
+    --sidebar-border: 147 24% 18%;
+    --sidebar-ring: 42 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
